@@ -201,6 +201,17 @@ export const projects: Project[] = [
     color: "#FFE600",
   },
   {
+    name: { en: "InfraPilot", fr: "InfraPilot" },
+    tech: ["Python", "LangGraph", "Ollama", "MCP", "pgvector", "Docker"],
+    description: {
+      en: "Fully local LangGraph agent turning natural-language infrastructure requests into policy-checked, human-approved Docker changes. Deterministic guardrails, RAG with programmatically verified citations, Langfuse observability. Benchmarked on 66 eval cases, 0 unsafe auto-runs on 17 adversarial ones.",
+      fr: "Agent LangGraph 100 % local qui transforme des demandes d'infrastructure en langage naturel en changements Docker vérifiés par une politique et approuvés par un humain. Garde-fous déterministes, RAG avec citations vérifiées par le code, observabilité Langfuse. Évalué sur 66 cas, 0 exécution non sûre sur 17 cas adverses.",
+    },
+    badge: "🛡️ Open source",
+    color: "#22D3EE",
+    link: "https://github.com/MagicPupu/InfraPilot",
+  },
+  {
     name: { en: "End of Studies Project", fr: "Projet de fin d'études" },
     subtitle: "ArianeGroup",
     tech: ["LLM", "Function Calling", "Python"],
@@ -285,6 +296,10 @@ export const skillGroups: SkillGroup[] = [
     color: "#FFE600",
     skills: [
       { name: "LLMs",           emoji: "🤖", level: 80 },
+      { name: "LangGraph",      emoji: "🕸️" },
+      { name: "Ollama",         emoji: "🦙" },
+      { name: "MCP",            emoji: "🔌" },
+      { name: "RAG",            emoji: "📚" },
       { name: "LlamaIndex",     emoji: "🦙", level: 75 },
       { name: "Kedro",          emoji: "🔁", level: 70 },
       { name: "Machine Learning", emoji: "🧠", level: 70 },

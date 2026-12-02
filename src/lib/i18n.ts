@@ -37,6 +37,7 @@ const en = {
   },
   projects: {
     title: "Projects",
+    viewProject: "View project",
   },
   skills: {
     title: "Skills",
@@ -103,6 +104,7 @@ const fr = {
   },
   projects: {
     title: "Projets",
+    viewProject: "Voir le projet",
   },
   skills: {
     title: "Compétences",

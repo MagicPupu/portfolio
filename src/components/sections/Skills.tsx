@@ -7,13 +7,14 @@ import {
   SiNodedotjs, SiGooglecloud, SiDocker, SiKubernetes, SiLinux,
   SiKalilinux, SiGit, SiStripe, SiMapbox, SiFirebase, SiMongodb, SiVercel,
   SiRuby, SiVite, SiShadcnui, SiFlydotio, SiKedro,
+  SiLanggraph, SiOllama, SiModelcontextprotocol,
 } from "react-icons/si"
 import { FaAws } from "react-icons/fa"
 import {
   LuDatabase, LuLayers, LuBlocks, LuCloud, LuTrendingUp, LuInfinity,
   LuCompass, LuUsers, LuMap, LuTarget, LuRocket, LuBot, LuBrain,
   LuNetwork, LuShieldCheck, LuFish, LuVenetianMask, LuBug,
-  LuChartColumn, LuBookOpen, LuBraces,
+  LuChartColumn, LuBookOpen, LuBraces, LuFileSearch,
 } from "react-icons/lu"
 import type { IconType } from "react-icons"
 import { useLanguage } from "@/contexts/LanguageContext"
@@ -63,6 +64,10 @@ const SKILL_ICONS: Record<string, IconType> = {
   "Startup Development": LuRocket,
   LLMs: LuBot,
   LlamaIndex: LuBookOpen,
+  LangGraph: SiLanggraph,
+  Ollama: SiOllama,
+  MCP: SiModelcontextprotocol,
+  RAG: LuFileSearch,
   Kedro: SiKedro,
   "Machine Learning": LuBrain,
   "Deep Learning": LuNetwork,

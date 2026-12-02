@@ -79,7 +79,7 @@ export function Projects() {
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-2 mt-6 font-mono text-xs text-white/40 hover:text-accent transition-colors duration-150"
                   >
-                    View project →
+                    {t.projects.viewProject} →
                   </a>
                 )}
               </div>
@@ -140,7 +140,7 @@ export function Projects() {
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 mt-6 font-mono text-xs text-white/40 hover:text-accent transition-colors duration-150"
                 >
-                  View project →
+                  {t.projects.viewProject} →
                 </a>
               )}
             </div>
